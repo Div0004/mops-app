@@ -1,0 +1,13 @@
+{
+  "appId": "ru.lisa.mops",
+  "appName": "Мопс с характером",
+  "webDir": "www",
+  "backgroundColor": "#ffd6e8",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_launcher",
+      "iconColor": "#ff6b9d",
+      "sound": "default"
+    }
+  }
+}
